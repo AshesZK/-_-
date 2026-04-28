@@ -22,4 +22,4 @@ dotnet build BiyskVkus.Mobile/BiyskVkus.Mobile.csproj -f net8.0-android
 dotnet publish BiyskVkus.Mobile/BiyskVkus.Mobile.csproj -f net8.0-android -c Release
 ```
 
-Подробная инструкция лежит в `docs/android-csharp-methodichka.md`.
+Подробная инструкция по коду, запуску, сборке APK/AAB и типичным ошибкам лежит в `docs/android-csharp-methodichka.md`.
