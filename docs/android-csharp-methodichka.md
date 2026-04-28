@@ -60,6 +60,9 @@ dotnet run --project BiyskVkus.Mobile/BiyskVkus.Mobile.csproj -f net8.0-android
 
 - `BiyskVkus.Mobile/MainActivity.cs` - основная логика приложения.
 - `HomeUrl` - адрес сайта, который открывается при старте.
+- `Resources/drawable/app_icon.xml` - векторная иконка приложения.
+- `Resources/drawable/splash_background.xml` - фон стартового экрана.
+- `Resources/values/styles.xml` - темы обычного экрана и splash screen.
 - `AndroidManifest.xml` - разрешения Android, включая доступ в интернет.
 - `Resources/values/strings.xml` - название приложения.
 - `BiyskVkus.Mobile.csproj` - настройки сборки Android-проекта.
@@ -109,8 +112,7 @@ dotnet publish BiyskVkus.Mobile/BiyskVkus.Mobile.csproj -f net8.0-android -c Rel
 
 ## 8. Что улучшить дальше
 
-- Добавить нативный экран загрузки с логотипом.
+- Заменить временную векторную иконку на финальный брендовый логотип.
 - Добавить pull-to-refresh.
 - Добавить нижнее меню с быстрыми ссылками.
-- Подготовить иконку приложения.
 - Согласовать с владельцем сайта адаптивную верстку под мобильный экран.

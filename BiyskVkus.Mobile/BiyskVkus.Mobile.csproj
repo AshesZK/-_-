@@ -10,6 +10,7 @@
     <ApplicationId>ru.biyskvkus22.mobile</ApplicationId>
     <ApplicationVersion>1</ApplicationVersion>
     <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
+    <ApplicationIcon>Resources/drawable/app_icon.xml</ApplicationIcon>
     <AndroidMinSdkVersion>23</AndroidMinSdkVersion>
     <AndroidTargetSdkVersion>35</AndroidTargetSdkVersion>
     <AndroidManifest>AndroidManifest.xml</AndroidManifest>

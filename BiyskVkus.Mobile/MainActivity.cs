@@ -12,7 +12,7 @@ namespace BiyskVkus.Mobile;
 [Activity(
     Label = "@string/app_name",
     Name = "ru.biyskvkus22.mobile.MainActivity",
-    Theme = "@style/AppTheme",
+    Theme = "@style/AppTheme.Splash",
     MainLauncher = true,
     Exported = true,
     ConfigurationChanges = ConfigChanges.Orientation | ConfigChanges.ScreenSize)]
@@ -26,6 +26,7 @@ public sealed class MainActivity : Activity
 
     protected override void OnCreate(Bundle? savedInstanceState)
     {
+        SetTheme(Resource.Style.AppTheme);
         base.OnCreate(savedInstanceState);
 
         Window?.SetStatusBarColor(Color.ParseColor("#1D1B16"));
